@@ -1,7 +1,6 @@
 class Config {
   static bool _updateAvaliable = false;
   static bool _isUpdateDialogOpen = false;
-  static String _appVersion = '1.1.5';
   static bool _hasInternet = false;
   static String _apkUrl = '';
   static String _newVersion = '';
@@ -56,14 +55,6 @@ class Config {
 
   static List<String> getDescription() {
     return _description;
-  }
-
-  static String getAppVersion() {
-    return _appVersion;
-  }
-
-  static void setAppVersion(String version) {
-    _appVersion = version;
   }
 
   static void setupdateAvailable(bool update) {

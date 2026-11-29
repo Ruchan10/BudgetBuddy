@@ -36,7 +36,7 @@ class UpdateManager {
       final latestVersion = versionData['version']?.toString();
 
       if (latestVersion == null ||
-          !_isVersionHigher(Config.getAppVersion(), latestVersion)) {
+          !_isVersionHigher(AppInfo.version, latestVersion)) {
         return false;
       }
 

@@ -1,0 +1,4 @@
+• New app icon, with a themed version on Android 13 and newer
+• The numpad's "-" key flips an amount between spending and income, also when editing an entry
+• The start screen and Settings show the right version number again
+• Smaller app size

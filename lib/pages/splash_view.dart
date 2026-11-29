@@ -1,4 +1,4 @@
-import 'package:budgget_buddy/core/config.dart';
+import 'package:budgget_buddy/core/app_info.dart';
 import 'package:budgget_buddy/core/routes.dart';
 import 'package:budgget_buddy/provider/settings_provider.dart';
 import 'package:budgget_buddy/provider/sync_provider.dart';
@@ -64,7 +64,7 @@ class _SplashViewState extends ConsumerState<SplashView> {
               right: 0,
               child: Center(
                 child: Text(
-                  'Version: ${Config.getAppVersion()}',
+                  'Version: ${AppInfo.version}',
                   style: TextStyle(fontSize: 20),
                 ),
               ),

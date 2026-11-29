@@ -1,8 +1,14 @@
+import 'package:flutter/services.dart' show appBuildName;
+
 /// Static facts about the app plus build-time switches.
 class AppInfo {
   AppInfo._();
 
   static const name = 'Budget Buddy';
+
+  /// The `1.2.3` part of `version:` in pubspec.yaml, compiled in by Flutter.
+  static const version = appBuildName ?? 'unknown';
+
   static const developer = 'RK';
   static const repoUrl = 'https://github.com/Ruchan10/BudgetBuddy';
   static const issuesUrl = '$repoUrl/issues';

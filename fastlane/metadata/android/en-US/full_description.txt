@@ -1,0 +1,14 @@
+Budget Buddy is a simple budget tracker that keeps your money records on your phone. No account, no ads, no tracking.
+
+Logging a purchase takes a few seconds: type a title and an amount, and you are done. The keyboard can open as soon as the app starts.
+
+Features:
+• Categories fill themselves in on the device and learn from your corrections. Tap a category to change it, or add your own.
+• Your current balance at a glance, with history grouped by day, month and year, each showing its income, spending and total.
+• Edit or delete any entry, including its date.
+• Works fully offline. Nothing leaves your phone unless you turn on sync.
+• Optional sync through your own free Supabase project keeps several devices in step. The app walks you through the setup, with copy buttons for everything you need.
+• Light, dark or system theme.
+• Any currency symbol, or none.
+
+Budget Buddy is free and open source software, licensed under the GNU GPL version 3 or later.

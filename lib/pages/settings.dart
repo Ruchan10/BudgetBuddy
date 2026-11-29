@@ -201,7 +201,7 @@ class _SettingsPageState extends ConsumerState<SettingsPage> {
                     ? 'Update available'
                     : 'Check for updates now',
               ),
-              subtitle: Text('Installed: ${Config.getAppVersion()}'),
+              subtitle: Text('Installed: ${AppInfo.version}'),
               trailing: _checkingForUpdate
                   ? const SizedBox.square(
                       dimension: 20,
@@ -251,7 +251,7 @@ class _SettingsPageState extends ConsumerState<SettingsPage> {
             leading: Image.asset('assets/images/logo.webp', width: 40),
             title: const Text(AppInfo.name),
             subtitle: Text(
-              'Version ${Config.getAppVersion()}\n'
+              'Version ${AppInfo.version}\n'
               'A simple, private, offline-first budget tracker.',
             ),
             isThreeLine: true,
@@ -273,7 +273,7 @@ class _SettingsPageState extends ConsumerState<SettingsPage> {
             onTap: () => showLicensePage(
               context: context,
               applicationName: AppInfo.name,
-              applicationVersion: Config.getAppVersion(),
+              applicationVersion: AppInfo.version,
             ),
           ),
           Padding(

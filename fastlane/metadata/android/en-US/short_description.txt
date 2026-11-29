@@ -1,0 +1,1 @@
+Quick, private budget tracker that works offline, with optional sync
